@@ -16,11 +16,23 @@ a
    margin-right: 30%;
 }
 
+.article-card
+{
+   display: block;
+   padding-top:2.5%;
+   padding-bottom: 2.5%;
+}
+
 article
 {
    margin-left: 15%;
    margin-right: 15%;
    border-style: solid;
+}
+
+article p
+{
+   padding: 1%;
 }
 
 #date
