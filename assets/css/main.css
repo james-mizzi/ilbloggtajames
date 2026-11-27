@@ -3,6 +3,13 @@
    text-align: right;
 }
 
+#flag-icon
+{
+   width: 1.5%;
+   vertical-align: middle;
+   border: solid grey;
+}
+
 a
 {
    text-decoration: none;
