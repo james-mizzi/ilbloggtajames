@@ -5,7 +5,7 @@
 
 #flag-icon
 {
-   width: 1.5%;
+   width: 2%;
    vertical-align: middle;
    border: solid grey;
 }
@@ -55,6 +55,11 @@ figure
 
 @media (max-width: 767px)
 {
+   #flag-icon
+   {
+      width: 5%;
+   }
+   
    #content
    {
       margin-left: 10%;
